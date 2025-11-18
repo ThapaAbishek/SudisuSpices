@@ -1,0 +1,110 @@
+.Twocontentpage{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    margin:25px 0px 30px 0px;
+}
+.firstcontentpage{
+    margin:0px 0px 0px 45px;
+}
+.firstcontentpage h1{
+   font-size:45px;
+} 
+.sameLineelements{
+    display:flex;
+    gap:18px;
+}
+#changingTheStyle{
+    color:rgb(38, 0, 255);
+}
+#transformthebutton{
+    transform: translateY(-45px);
+}
+.Bottom_no_disturbancetoothers{
+border-radius:50px;
+  height:10vh;
+  width:15vw;
+  border:none;
+  margin-bottom:17px;
+  margin-top:65px;
+  box-shadow: 1px 2px 6px;
+  font-size:19px;
+}
+.firstcontentpage p{
+    font-family:Arial, Helvetica, sans-serif;
+    opacity:0.6; 
+    font-size:18px;
+    margin:25px 0px 0px 0px;
+    line-height:30px;
+}
+.Bodypartandslogan{
+    background-image: url('/catalouge.jpg');  
+background-repeat:no-repeat;
+height:70vh;
+background-position: center;  
+background-size: cover;     
+width:45vw;
+margin:7px auto;
+border-radius:11px;
+}
+.partofbackgroundimage{
+    background-color:rgba(0, 0, 0, 0.736);
+    height:70vh;
+    z-index:100;
+    border-radius:11px;
+}
+.Bodypartandslogan p{
+    font-size:30px;
+ height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+width:50%;
+text-align:center;
+margin:auto;
+color:whitesmoke;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.numberstyling{
+    color:blue;
+}
+.loginpage img{
+height:2.5vh;
+}
+.styletheuserimage{
+    display:flex;
+    gap:25px;
+}
+.buytheproductnow button{
+    height:8vh;
+    width:18vw;
+    border-radius:12px;
+  background: linear-gradient(135deg, #0056d2, #0077ff);
+  transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 86, 210, 0.3);
+    transform: perspective(1000px) rotateX(0deg);
+    font-size:20px;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+border:none;
+}
+
+.loginpage button{
+height:8vh;
+width:13vw;
+ font-size:20px;
+ color:blue;
+ font-family: Verdana, Geneva, Tahoma, sans-serif; 
+ border-radius:12px;
+ border:none;
+ border:3px solid blue;
+  display:flex;
+ justify-content:center;
+ align-items:center;
+gap:12px;
+background-color:white;
+}
+button p{
+transform: translatey(-10px);
+}

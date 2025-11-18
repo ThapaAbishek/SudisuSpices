@@ -1,0 +1,84 @@
+.containerofwholecard{
+background-color: rgba(0, 0, 0, 0.14);
+}
+.shopsItems {
+  height:58vh;
+  width:20vw;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  margin: 12px;
+  overflow: hidden;
+  background-color: #fffffff1;
+  transition: transform 0.2s ease;
+  }
+
+.shopsItems:hover {
+  transform: translateY(-7px);
+
+}
+
+.shopsItems img {
+  height:220px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.foradditionalstyling {
+padding:10px;
+font-size:20px;
+  text-align: center;
+}
+
+.shopsItems h4 {
+  font-size:22px;
+  font-weight: bold;
+  margin:3px 0;
+}
+
+.description {
+  font-size:15px;
+  color: #666;
+}
+
+.allthebuttonelements {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding:2px;
+  gap:2px;
+}
+
+.discount-text {
+  color: green;
+  font-weight: bold;
+  font-size:20px;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.final-price {
+  color: #e60000;
+  font-weight: bolder;
+  font-size:25px;
+}
+
+.stylingthebutton {
+  font-size:15px;
+  font-weight:300;
+  border: none;
+  background-color: #00bcd4;
+  color: white;
+  border-radius: 6px;
+  width:100px;
+  height:30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  transform: translateY(25px);
+}
+
+.stylingthebutton:hover {
+  background-color: #019aa6;
+}

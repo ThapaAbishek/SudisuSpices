@@ -1,0 +1,59 @@
+.blog-container {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.spice-box {
+  background-color: #fff6ec;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.spice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.spice-header h2 {
+  font-size: 20px;
+  margin: 0;
+  color: #663300;
+}
+
+.spice-header button {
+  font-size: 20px;
+  background-color: #ffcc80;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #333;
+  transition: background-color 0.2s;
+}
+
+.spice-header button:hover {
+  background-color: #ffb74d;
+}
+
+.spice-summary {
+  margin-top: 10px;
+  color: #444;
+  font-size: 15px;
+}
+
+.spice-full {
+  margin-top: 10px;
+  color: #222;
+  font-size: 15px;
+  font-style: italic;
+}

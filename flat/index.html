@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudisu - SpiceVerse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b328cfb587.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div class="container">
+<div class="form-element">
+<h1 id="headsign">Sign up</h1>
+<form id="signupForm">
+    <div class="input group">
+      <div class="input-field" id="namefield">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" placeholder="name" id="nametaken" required>
+      </div>
+      <div class="input-field">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Email" id="emailtaken" required>
+      </div>
+      <div class="input-field">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="password" id="passwordtaken" required>
+      </div>
+      <div id="lostfile"></div>
+    </div>
+    <div class="button-field">
+      <button type="submit" id="signupBtn">sign-up</button>
+      <button type="button" onclick="signindisplay()" class="disable" id="signinBtn">sign-in</button>
+    </div>
+  </form>
+  
+
+</div>
+   </div>
+   <script src="index.js"></script>
+</body>
+</html>

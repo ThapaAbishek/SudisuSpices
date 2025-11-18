@@ -1,0 +1,75 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.logoofimage img{
+    height:11vh;
+    width:7vw;
+    padding:10px 0px 0px 0px;
+    margin:0px 0px 0px 10px;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    height:15vh;
+    width:100%;
+    background-color:beige;
+    gap:40px;
+}
+nav .searchbutton{
+    display:flex;
+    gap:3px;
+}
+nav .searchbutton img{
+    height:29px;
+}
+nav .searchbutton input{
+    height:29px;
+    font-size:14px;
+    margin: 0px 0px 0px 10px;
+    width:28vw;
+    border-radius:4px;
+
+}
+
+nav .searchbutton ::placeholder{
+    font-size:14px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+   height:18px;
+    width:24vw;
+}
+
+
+nav ul{
+    display:flex;
+    gap:35px; 
+    font-size:18px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+margin:0px 55px 0px 0px;
+}
+nav ul li{
+    list-style:none;
+    text-decoration:none;
+}
+.Footertag{
+    color:black;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+    width:99.92%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height:9vh;
+    border:0.5px solid;
+}
+.Footertag p{
+    font-size: 15px;
+}
+.Linkstyling{
+    text-decoration:none;
+    color:black;
+}
+nav ul li .Linkstyling:hover{
+    color:blue;
+    border-bottom: 1px solid blue;
+}

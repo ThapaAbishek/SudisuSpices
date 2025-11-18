@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter is increased without using react</title>
+    <style>
+.shortenthewidth{
+    width:315px;
+}
+#counter{
+    text-align:center;
+}
+        .displaythemessage{
+            display:flex;
+            gap:15px;
+        }
+        .functionofthecounter{
+             display:flex;
+            gap:115px;
+        }
+    </style>
+</head>
+<body>
+    <div class="shortenthewidth">
+<p id="counter">0</p>
+    <div class="displaythemessage">
+ <p>counter gets increased.</p>
+ <p>Counter gets decreased.</p>
+    </div>
+   <div class="functionofthecounter">
+     <button id="countergetsincreased">Click me!</button>
+    <button id="countergetsdecreased">Click me! </button>
+   </div>
+    </div>
+    
+   
+    <script>
+        document.getElementById("countergetsincreased").addEventListener("click", ()=>{
+
+            let num=parseInt(document.getElementById("counter").innerHTML);
+            document.getElementById("counter").innerHTML=num+1;
+        })
+   document.getElementById("countergetsdecreased").addEventListener("click", ()=>{
+    let num1=parseInt(document.getElementById("counter").innerHTML);
+    document.getElementById("counter").innerHTML=num1-1;
+   })
+    </script>
+</body>
+</html>

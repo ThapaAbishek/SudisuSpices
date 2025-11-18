@@ -1,0 +1,66 @@
+.threegridcontent{
+    border-top: 1px solid;
+    display:grid;
+    grid-template-columns:2.5fr 1fr 1fr;
+
+}
+.firstgrid{
+    display:flex;
+    flex-direction:column;
+    margin:0px 0px 0px 17px;
+    
+}
+.firstgrid p{
+    transform: translateY(-17px);
+   font-size:17px;
+}
+.firstgrid img{
+    height:95px;
+    width:5vw;
+}
+.secondgrid{
+     margin:0px 0px 0px 22px;
+}
+.secondgrid ul{
+    display: flex;
+    flex-direction: column;
+    font-size:18px;
+    gap:18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.thirdgrid ul{
+     display: flex;
+    flex-direction: column;
+    font-size:18px;
+    gap:19px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.secondgrid ul li{
+    list-style:none;
+    width:5vw;
+}
+.thirdgrid ul li{
+    list-style:none;
+    width:9.5vw;
+}
+.secondgrid ul li:hover{
+    transform:translateY(-4px);
+    color:blue;
+    border-bottom:1px solid;
+}
+.thirdgrid ul li:hover{
+    transform:translateY(-4px);
+    color:blue;
+    border-bottom:1px solid;
+}
+.secondgrid h4, .thirdgrid h4{
+    font-size:19px;
+    margin:8px 0px 8px 0px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing:1px;
+}
+.thirdgrid{
+    margin:0px 0px 0px 22px;
+}

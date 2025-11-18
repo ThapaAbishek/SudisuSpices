@@ -1,0 +1,22 @@
+.read-more-link{
+    text-decoration:none;
+    color:orange;
+    margin: auto;
+    letter-spacing: 2px;
+    border-bottom: 2px solid orange;
+}
+.threelineelementsforparagraph {
+    width: 65vw;
+    margin: auto;
+    font-size: 17px;
+    line-height: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.thirdparagraphforparagraph .read-more-link:hover {
+    font-size: 20px;
+    color: green;
+    border-bottom: 2px solid green;
+}

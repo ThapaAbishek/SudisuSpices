@@ -1,0 +1,94 @@
+.Appshopliststyling{
+   display: grid;
+   grid-template-columns:1fr 1fr 1fr;
+   background-color:white;
+}
+.firstcontentelements{
+       height: 67vh;
+        width: 25vw;
+        box-shadow: 1px 1px 9px ;
+        margin: 0px 55px 0px 55px;
+        border-radius:15px;
+        position: sticky;
+        top: 45px;
+        background-color:white;
+}
+.main_nav_section h1{
+    font-size:35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.main_nav_section p{
+    margin:6px 0px 15px 0px;
+    font-size:20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    opacity:0.95;
+}
+.allshoplistelements{
+    background-color:rgba(0, 0, 0, 0.14);
+}
+.anothernav_section input{
+    height:5vh;
+    width:14vw;
+    border-radius:7px;
+   padding:0px 0px 0px 10px;
+    opacity:0.5px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-size:15px;
+}
+#headingpartofappshoplist{
+    display:flex;
+    width:85vw;
+    justify-content:space-between;
+    margin: auto;
+}
+.main_nav_section, .anothernav_section{
+    margin:15px 0px 0px 0px;
+}
+.Appshopliststyling{
+      margin:15px 0px 0px 0px,
+}
+.secondcontentelements p{
+     font-size:18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    opacity:1;
+}
+.firstcontentelements{
+    display:flex;
+    flex-direction:column;
+    gap:45px;
+    justify-content:center;
+    align-items:center;
+}
+.catagories, .quantity, .mostsold{
+    display:flex;
+    flex-direction:column;
+}
+#catogoriesofproduct, #smallproducts, #mostsoldproducts{
+    width:20vw;
+    height:6vh;
+border-radius:9px;
+font-size:15px;
+margin:3px 0px 0px 0px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.firstcontentelements label{
+    font-size:18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.applyfilters button{
+     width:20vw;
+    height:6vh;
+    border:none;
+    background-color:blue;
+    font-size:18px;
+    border-radius:9px;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transform: translateY(-10px);
+}
+firstcontentelements option{
+    font-size:35px;
+}
+.headingforstyling{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
